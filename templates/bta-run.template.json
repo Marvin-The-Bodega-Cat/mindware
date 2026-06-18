@@ -1,0 +1,51 @@
+{
+  "schema_version": "mindware.bta.run.v1",
+  "run_id": "run-your-artifact-0001",
+  "artifact_intent": "Describe the artifact you intend to collapse from blocks and proof of search.",
+  "blocks": [
+    {
+      "id": "block-origin-brief",
+      "title": "Origin brief",
+      "source_note": "Where this block came from.",
+      "provenance": "How it was captured and by whom/what.",
+      "rights": "Public, private, licensed, owned, synthetic, etc.",
+      "claims": ["What this block contributes."],
+      "known_limits": ["What this block does not prove."]
+    }
+  ],
+  "mind": {
+    "id": "mind-artifact-builder",
+    "name": "Artifact Builder",
+    "strategy": "How this mind searches from blocks to artifact.",
+    "feedback_policy": "How negative feedback enters and changes the run.",
+    "collapse_criteria": ["Specific criterion for final artifact selection."],
+    "subminds": [
+      {
+        "id": "submind-critic",
+        "role": "Critic",
+        "responsibility": "Find the failure modes before the market does.",
+        "failure_mode": "Performs cleverness instead of useful critique."
+      }
+    ]
+  },
+  "beamline": {
+    "id": "beamline-your-artifact",
+    "phases": [
+      {"name": "intake", "action": "Register blocks.", "receipt": "receipt-intake-0001"},
+      {"name": "critique", "action": "Apply negative feedback.", "receipt": "receipt-critique-0001"},
+      {"name": "collapse", "action": "Select final artifact.", "receipt": "receipt-collapse-0001"}
+    ]
+  },
+  "artifact": {
+    "id": "artifact-your-artifact-v0",
+    "type": "replace-me",
+    "title": "Your Artifact v0",
+    "uri": "artifacts/your-artifact-v0.md",
+    "collapse_decision": "Explain why this artifact was selected from the beamline."
+  },
+  "proof_of_search": [
+    {"id": "receipt-intake-0001", "kind": "intake", "summary": "Blocks registered."},
+    {"id": "receipt-critique-0001", "kind": "negative-feedback", "summary": "Critique applied and logged."},
+    {"id": "receipt-collapse-0001", "kind": "collapse-decision", "summary": "Final selection rationale."}
+  ]
+}

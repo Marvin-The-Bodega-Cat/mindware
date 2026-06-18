@@ -1,0 +1,139 @@
+{
+  "schema_version": "mindware.bta.run.v1",
+  "run_id": "run-marvin-pyramid-payments-0001",
+  "artifact_intent": "Produce a public concept artifact for Marvin's Pyramid Payments: a creator-project launch workflow using negative feedback, contribution rewards, and proof-of-search receipts between t=0 and t=1.",
+  "blocks": [
+    {
+      "id": "block-origin-brief",
+      "title": "Marvin's Pyramid Payments origin brief",
+      "source_note": "User-provided concept note describing t=0, t=1, negative feedback, meme coin incentives, semantic feedback mapping, and downstream wallets.",
+      "provenance": "Captured from direct project brief in operator session.",
+      "rights": "Project-origin material controlled by repo owner unless separately relicensed.",
+      "claims": [
+        "Early proximity to a creative idea can be valuable when real value is created.",
+        "Negative feedback is the value creation mechanism between t=0 and t=1.",
+        "A project-specific currency can reward research, marketing, building, sharing, and critique contributions."
+      ],
+      "known_limits": [
+        "Token/legal/compliance boundaries are not resolved.",
+        "Economic mechanism is conceptual, not tested."
+      ]
+    },
+    {
+      "id": "block-bta-definitions",
+      "title": "BTA vocabulary",
+      "source_uri": "specs/bta.md",
+      "provenance": "Mindware draft specification in this repo.",
+      "rights": "MIT repo content.",
+      "claims": [
+        "An artifact is a crystallized view of blocks collapsed from beamline proof of search.",
+        "A mind is a system that creates a beamline."
+      ],
+      "known_limits": [
+        "Draft vocabulary; subject to replacement when real runs falsify it."
+      ]
+    }
+  ],
+  "mind": {
+    "id": "mind-bta-launch-architect",
+    "name": "BTA Launch Architect",
+    "strategy": "Turn a project brief and supporting blocks into a public launch artifact by explicitly routing through critique, mechanism design, implementation planning, and proof-of-search receipts.",
+    "feedback_policy": "Require negative feedback before collapse. Praise is not evidence unless it changes a decision or predicts an outcome.",
+    "collapse_criteria": [
+      "Artifact names t=0 and t=1 boundaries.",
+      "Artifact links economic rewards to measurable contribution classes.",
+      "Artifact identifies unresolved risks instead of laundering them into vibes.",
+      "Artifact includes proof-of-search receipts."
+    ],
+    "subminds": [
+      {
+        "id": "submind-scout",
+        "role": "Scout",
+        "responsibility": "Identify needed source blocks and missing evidence.",
+        "failure_mode": "Collects impressive material without relevance."
+      },
+      {
+        "id": "submind-critic",
+        "role": "Critic",
+        "responsibility": "Apply negative feedback to mechanism, audience, and artifact clarity.",
+        "failure_mode": "Confuses cynicism with criticism."
+      },
+      {
+        "id": "submind-builder",
+        "role": "Builder",
+        "responsibility": "Create the candidate artifact and wire it to manifests.",
+        "failure_mode": "Ships a scaffold and calls it a system."
+      },
+      {
+        "id": "submind-auditor",
+        "role": "Auditor",
+        "responsibility": "Check provenance, receipts, and collapse criteria.",
+        "failure_mode": "Approves narrative consistency instead of evidence."
+      }
+    ]
+  },
+  "beamline": {
+    "id": "beamline-pyramid-payments-concept",
+    "phases": [
+      {
+        "name": "intake",
+        "action": "Register origin brief and BTA vocabulary as blocks.",
+        "receipt": "receipt-intake-0001"
+      },
+      {
+        "name": "synthesis",
+        "action": "Map t=0 to t=1 transformation, contribution classes, and artifact surface.",
+        "receipt": "receipt-synthesis-0001"
+      },
+      {
+        "name": "negative-feedback",
+        "action": "Identify ways this becomes a pyramid scheme, empty token, or unmeasured creator theater.",
+        "receipt": "receipt-critique-0001"
+      },
+      {
+        "name": "revision",
+        "action": "Revise artifact criteria to require measurable contributions and explicit unresolved risk ledger.",
+        "receipt": "receipt-revision-0001"
+      },
+      {
+        "name": "collapse",
+        "action": "Choose current concept artifact because it is specific enough to build but honest about token/legal unknowns.",
+        "receipt": "receipt-collapse-0001"
+      }
+    ]
+  },
+  "artifact": {
+    "id": "artifact-pyramid-payments-concept-v0",
+    "type": "concept-manifest",
+    "title": "Marvin's Pyramid Payments BTA Concept Artifact v0",
+    "uri": "artifacts/pyramid-payments-concept-v0.md",
+    "collapse_decision": "Collapse v0 as a concept artifact, not as an economic launch, because the beamline has enough specificity for implementation planning but not enough legal/mechanism evidence for deployment."
+  },
+  "proof_of_search": [
+    {
+      "id": "receipt-intake-0001",
+      "kind": "intake",
+      "summary": "Origin brief registered as a block with explicit limits."
+    },
+    {
+      "id": "receipt-synthesis-0001",
+      "kind": "synthesis",
+      "summary": "Mapped origin brief into t=0/t=1 boundaries, contribution classes, semantic feedback layer, and token-layer hypothesis."
+    },
+    {
+      "id": "receipt-critique-0001",
+      "kind": "negative-feedback",
+      "summary": "Primary risks: pyramid-scheme optics, low-quality contribution farming, semantic-analysis overclaiming, and unresolved token compliance."
+    },
+    {
+      "id": "receipt-revision-0001",
+      "kind": "revision",
+      "summary": "Revised collapse criteria so v0 can only claim concept-artifact status until mechanism and compliance evidence exist."
+    },
+    {
+      "id": "receipt-collapse-0001",
+      "kind": "collapse-decision",
+      "summary": "Selected a concept artifact rather than a launch artifact because evidence is insufficient for deployment. A small disappointment, which is often the shape of accuracy."
+    }
+  ]
+}

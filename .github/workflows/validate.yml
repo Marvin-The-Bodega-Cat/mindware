@@ -1,0 +1,17 @@
+name: Validate BTA manifests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate examples
+        run: python tools/validate_bta.py examples/minimal-bta-run.json templates/bta-run.template.json

@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mindware.local/schemas/bta-run.schema.json",
+  "title": "BTA Run Manifest",
+  "type": "object",
+  "required": ["schema_version", "run_id", "artifact_intent", "blocks", "mind", "beamline", "artifact", "proof_of_search"],
+  "properties": {
+    "schema_version": {"const": "mindware.bta.run.v1"},
+    "run_id": {"type": "string", "minLength": 3},
+    "artifact_intent": {"type": "string", "minLength": 10},
+    "blocks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "provenance", "rights", "claims", "known_limits"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^block-[a-zA-Z0-9._-]+$"},
+          "title": {"type": "string", "minLength": 1},
+          "source_uri": {"type": "string"},
+          "source_note": {"type": "string"},
+          "provenance": {"type": "string", "minLength": 1},
+          "rights": {"type": "string", "minLength": 1},
+          "claims": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "known_limits": {"type": "array", "items": {"type": "string"}},
+          "hash": {"type": "string"}
+        },
+        "anyOf": [{"required": ["source_uri"]}, {"required": ["source_note"]}]
+      }
+    },
+    "mind": {
+      "type": "object",
+      "required": ["id", "name", "strategy", "feedback_policy", "collapse_criteria"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^mind-[a-zA-Z0-9._-]+$"},
+        "name": {"type": "string"},
+        "strategy": {"type": "string"},
+        "feedback_policy": {"type": "string"},
+        "collapse_criteria": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "subminds": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "role", "responsibility"],
+            "properties": {
+              "id": {"type": "string"},
+              "role": {"type": "string"},
+              "responsibility": {"type": "string"},
+              "failure_mode": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    "beamline": {
+      "type": "object",
+      "required": ["id", "phases"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^beamline-[a-zA-Z0-9._-]+$"},
+        "phases": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "required": ["name", "action", "receipt"],
+            "properties": {
+              "name": {"type": "string"},
+              "action": {"type": "string"},
+              "receipt": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    "artifact": {
+      "type": "object",
+      "required": ["id", "type", "title", "collapse_decision"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^artifact-[a-zA-Z0-9._-]+$"},
+        "type": {"type": "string"},
+        "title": {"type": "string"},
+        "uri": {"type": "string"},
+        "collapse_decision": {"type": "string", "minLength": 10}
+      }
+    },
+    "proof_of_search": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "summary"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^receipt-[a-zA-Z0-9._-]+$"},
+          "kind": {"type": "string"},
+          "summary": {"type": "string"},
+          "uri": {"type": "string"}
+        }
+      }
+    }
+  }
+}
