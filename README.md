@@ -52,6 +52,20 @@ Expected result:
 valid: examples/minimal-bta-run.json
 ```
 
+## Plug-in toolboxes
+
+Mindware supplies the BTA artifact pipeline: blocks, minds, beamlines, proof of search, and collapse decisions.
+
+Reusable epistemic instruments live in separate toolboxes so this repo stays a protocol scaffold instead of becoming a drawer full of tools.
+
+- Epistemic Toolbox: concept/reference/claim measurement tools, including paper concept-equivalence receipts.
+  https://github.com/Marvin-The-Bodega-Cat/epistemic-toolbox
+
+```text
+Mindware:          artifact pipeline
+Epistemic Toolbox: concept/reference/claim measurement tools
+```
+
 ## Why this matters
 
 Creative work usually hides the search and displays only the polished result. That makes feedback illegible and ownership arguments sentimental.
